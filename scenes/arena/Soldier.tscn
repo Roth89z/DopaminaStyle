@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/arena/Soldier.gd" id="1"]
+
+[sub_resource type="CircleShape2D" id="1"]
+radius = 16.0
+
+[node name="Soldier" type="Area2D"]
+script = ExtResource("1")
+collision_layer = 2
+collision_mask = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("1")
+
+[node name="Polygon2D" type="Polygon2D" parent="."]
+color = Color(0.2, 0.9, 0.3, 1)
+polygon = PackedVector2Array(Vector2(-16, -16), Vector2(16, -16), Vector2(16, 16), Vector2(-16, 16))
